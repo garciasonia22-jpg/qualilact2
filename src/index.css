@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    background-color: #F0F5F9;
+    color: #1F2937;
+  }
+
+  /* Hide number input spinners matching original QualiLact CSS */
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+.ql-input {
+  width: 100%;
+  background-color: #F4F4F4;
+  border: 1.5px solid #D1D5DB;
+  border-radius: 8px;
+  color: #1F2937;
+  font-size: 14px;
+  padding: 8px 12px;
+  transition: border-color 0.18s, box-shadow 0.18s, background-color 0.18s;
+}
+
+.ql-input:focus {
+  border-color: #0056A3;
+  box-shadow: 0 0 0 3px rgba(0, 86, 163, 0.12);
+  background-color: #FFFFFF;
+  outline: none;
+}
+
+.ql-input-error {
+  border: 2px solid #EF4444 !important;
+  background-color: #FFF0F0 !important;
+}
+
+.ql-label {
+  display: block;
+  color: #555555;
+  font-weight: 600;
+  font-size: 12.5px;
+  letter-spacing: 0.3px;
+  margin-bottom: 5px;
+}
+
+.ql-section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0056A3;
+  margin: 14px 0 8px 0;
+  letter-spacing: 0.4px;
+  border-left: 4px solid #0056A3;
+  padding-left: 10px;
+}
+
+.ql-btn-primary {
+  background-color: #0056A3;
+  color: #FFFFFF;
+  border: 1.5px solid #0056A3;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 9px 16px;
+  cursor: pointer;
+  transition: background-color 0.15s, opacity 0.15s;
+}
+
+.ql-btn-primary:hover:not(:disabled) {
+  background-color: #004285;
+}
+
+.ql-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ql-btn-secondary {
+  background-color: #FFFFFF;
+  color: #1F2937;
+  border: 1.5px solid #D1D5DB;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 9px 16px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.ql-btn-secondary:hover:not(:disabled) {
+  border-color: #0056A3;
+  color: #0056A3;
+  background-color: #F0F5FB;
+}
+
+.ql-btn-secondary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ql-card {
+  background-color: #FAFAFA;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  padding: 16px;
+}
